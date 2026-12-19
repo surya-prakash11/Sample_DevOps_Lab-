@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Surya Prakash — Sample Project</title>
+<style>
+  :root { --bg:#0f1115; --card:#181b22; --accent:#4f8cff; --text:#e6e8ee; --muted:#9aa3b2; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { font-family:system-ui,-apple-system,"Segoe UI",sans-serif; background:var(--bg); color:var(--text); line-height:1.6; }
+  header { padding:4rem 1.5rem 3rem; text-align:center; background:linear-gradient(160deg,#1b2030,#0f1115); }
+  header h1 { font-size:2.25rem; letter-spacing:-0.02em; }
+  header p { color:var(--muted); margin-top:0.5rem; }
+  .btn { display:inline-block; margin-top:1.5rem; padding:0.7rem 1.4rem; background:var(--accent); color:#fff; border-radius:8px; text-decoration:none; font-weight:600; }
+  main { max-width:900px; margin:0 auto; padding:3rem 1.5rem; }
+  h2 { font-size:1.4rem; margin-bottom:1rem; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:1rem; margin-bottom:3rem; }
+  .card { background:var(--card); border:1px solid #242934; border-radius:12px; padding:1.25rem; }
+  .card h3 { font-size:1.05rem; margin-bottom:0.4rem; }
+  .card p { color:var(--muted); font-size:0.92rem; }
+  table { width:100%; border-collapse:collapse; background:var(--card); border-radius:12px; overflow:hidden; }
+  th, td { padding:0.75rem 1rem; text-align:left; border-bottom:1px solid #242934; font-size:0.92rem; }
+  th { background:#1f2430; }
+  footer { text-align:center; padding:2rem; color:var(--muted); font-size:0.85rem; border-top:1px solid #242934; }
+  a { color:var(--accent); }
+</style>
+</head>
+<body>
+  <header>
+    <h1>Sample Project Page</h1>
+    <p>A starter HTML page you can push straight to GitHub Pages.</p>
+    <a class="btn" href="#features">Explore</a>
+  </header>
+
+  <main>
+    <section id="features">
+      <h2>Features</h2>
+      <div class="grid">
+        <div class="card"><h3>Responsive</h3><p>Fluid grid layout that adapts from phone to desktop without a framework.</p></div>
+        <div class="card"><h3>Zero dependencies</h3><p>Plain HTML and CSS in a single file — nothing to install or build.</p></div>
+        <div class="card"><h3>Dark theme</h3><p>CSS custom properties make recolouring the whole page a one-line change.</p></div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Tech stack</h2>
+      <table>
+        <thead><tr><th>Layer</th><th>Choice</th><th>Why</th></tr></thead>
+        <tbody>
+          <tr><td>Markup</td><td>HTML5</td><td>Semantic, accessible structure</td></tr>
+          <tr><td>Styling</td><td>CSS variables</td><td>Theming without a preprocessor</td></tr>
+          <tr><td>Hosting</td><td>GitHub Pages</td><td>Free static hosting from the repo</td></tr>
+        </tbody>
+      </table>
+    </section>
+  </main>
+
+  <footer>
+    Built as a sample — replace this content with your own. <a href="https://github.com">View on GitHub</a>
+  </footer>
+</body>
+</html>
